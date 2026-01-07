@@ -5,6 +5,7 @@ function calculateElectricity($voltage, $current, $rate, $hours) {
     $power = $voltage * $current;
 
     // Energy in kilowatt-hours (kWh)
+    // Convert watts to kilowatt-hours by dividing by 1000
     $energy = ($power * $hours) / 1000;
 
     // Total charge in RM (rate is in sen)
