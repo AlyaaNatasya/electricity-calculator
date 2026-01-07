@@ -1,0 +1,20 @@
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  font-weight: bold;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+label {
+  font-weight: 600;
+}
+
+p {
+  margin-bottom: 5px;
+}
